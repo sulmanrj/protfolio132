@@ -1,0 +1,354 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap");
+
+:root {
+  --primary-color: rgb(59, 224, 59);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family: sans-serif;
+  color: white;
+  position: relative;
+}
+.bg-icon {
+  font-size: 1rem;
+  position: absolute;
+  color: var(--primary-color);
+  opacity: 0.5;
+  position: absolute;
+}
+
+.bg-icon1  { top: 12%; left: 0%; }      /* Top-left */
+.bg-icon2  { top: 0%; right: 0%; }     /* Top-right */
+.bg-icon3  { bottom: 27%; left: 0%; }   /* Bottom-left */
+.bg-icon4  { bottom: 0%; right: 0%; }  /* Bottom-right */
+.bg-icon5  { top: 0%; left: 25%; }
+.bg-icon6  { top: 0%; left: 50%; }
+.bg-icon7  { top: 0%; left: 75%; }
+
+.bg-icon8  { bottom: 0%; left: 20%; }
+.bg-icon9  { bottom: 0%; left: 50%; }
+.bg-icon10 { bottom: 0%; right: 20%; }
+
+.bg-icon11 { top: 20%; left: 0%; }
+.bg-icon12 { top: 50%; left: 0%; }
+.bg-icon13 { bottom: 20%; left: 0%; }
+.bg-icon14 { top: 25%; right: 0%; }
+.bg-icon15 { top: 50%; right: 0%; }
+.bg-icon16 { bottom: 25%; right: 0%; }
+
+
+.bg-icon17 { top: 20%; left: 20%; }
+.bg-icon18 { top: 30%; left: 70%; }
+.bg-icon19 { top: 40%; left: 45%; }
+.bg-icon20 { top: 50%; left: 60%; }
+
+.bg-icon21 { top: 60%; left: 30%; }
+.bg-icon22 { top: 70%; left: 65%; }
+.bg-icon23 { top: 75%; left: 40%; }
+.bg-icon24 { top: 80%; left: 10%; }
+
+.bg-icon25 { top: 85%; right: 15%; }
+.bg-icon26 { top: 65%; right: 35%; }
+.bg-icon27 { top: 35%; right: 45%; }
+.bg-icon28 { top: 25%; right: 25%; }
+
+.bg-icon29 { top: 10%; left: 10%; }
+.bg-icon30 { top: 15%; right: 10%; }
+.bg-icon31 { bottom: 10%; left: 15%; }
+.bg-icon32 { bottom: 15%; right: 15%; }
+.bg-icon33 { bottom: 5%; left: 40%; }
+.bg-icon34 { top: 5%; right: 40%; }
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+.navitem {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  color: white;
+  cursor: pointer;
+}
+.listicon {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  display: none;
+}
+.name,
+.resume {
+  font-size: 1.5rem;
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--primary-color);
+}
+
+.navitem li {
+  transition: 2s;
+}
+.navitem li:hover {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+}
+.hero {
+  text-align: center;
+}
+.hero-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+.username {
+  font-family: "Black Ops One", system-ui;
+  font-size: 5rem;
+}
+.greeting {
+  font-size: 1.4rem;
+  color: var(--primary-color);
+}
+.skill {
+  text-transform: capitalize;
+  color: var(--primary-color);
+}
+.info {
+  width: 60%;
+  margin: 1rem auto;
+  color: aliceblue;
+  font-size: o.5rem;
+}
+.social {
+  font-size: 1rem;
+  color: var(--primary-color);
+  display: flex;
+  justify-content: center;
+  opacity: 1;
+  gap: 1rem;
+}
+.bg-icon {
+  animation: spin 5s ease-in infinite alternate;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0);
+  }
+  50% {
+    filter: grayscale(100%);
+    transform: rotate(360deg);
+  }
+  75% {
+    transform: rotate(180%);
+    filter: grayscale(0%);
+  }
+}
+
+@media (max-width: 680px) {
+  .username {
+    font-size: 4rem;
+  }
+  .info {
+    width: 70%;
+  }
+}
+.about-header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.line {
+  width: 20%;
+  height: 2px;
+  background-color: rgb(218, 206, 206);
+}
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  font-size: 0.9rem;
+  width: 80%;
+  margin: auto;
+}
+.a-imag {
+  width: 250px;
+  height: 250px;
+  position: relative;
+  z-index: 1;
+}
+
+.a-imag img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 44% 36% 73% 27% / 37% 17% 83% 63%; /* Make it match the blob */
+  position: relative;
+  z-index: 1;
+}
+
+.ablock {
+  position: absolute;
+  width: 103%;
+  height: 100%;
+  background-color:rgba(125, 218, 125, 0.5);
+border:2px solid var(--primary-color ) ;
+  border-radius: 44% 36% 73% 27% / 37% 17% 83% 63%;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation:block 4s linear infinite ;
+
+}
+@keyframes block{
+  from{
+    transform:translate(-50%, -50%) rotate(0);
+  }to{
+transform:translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+
+.a-content {
+  width: 80%;
+  font-size: 0.8rem;
+}
+.tech-header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  font-family: sans-serif;
+}
+.tech-content li img {
+  width: 40px;
+  height: 40px;
+}
+.tech-content li {
+  display: flex;
+  align-items: center;
+  width: 31%;
+  background-color: rgb(32, 28, 28);
+  margin-bottom: 0.5rem;
+  list-style: none;
+}
+.tech-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  width: 80%;
+  margin: auto;
+}
+
+@media (max-width: 770px) {
+  .info {
+    width: 80%;
+  }
+  .listicon {
+    display: none;
+  }
+  .about-content {
+    width: 95%;
+  }
+}
+@media (max-width: 620px) {
+  .listicon {
+    display: show;
+  }
+}
+@media (max-width: 595px) {
+  .listicon {
+    display: block;
+    text-align: center;
+  }
+  .navitem {
+    display: none;
+  }
+  .social {
+    font-size: 1rem;
+  }
+  .about-content {
+    flex-direction: column;
+  }
+  .a-imag {
+    width: 50%;
+  }
+  .a-content {
+    font-size: 1.5rem;
+  }
+  .info {
+    font-size: 1.3rem;
+  }
+}
+@media (max-width: 530px) {
+  .username {
+    font-size: 3rem;
+  }
+  .greeting {
+    font-size: 1.5rem;
+  }
+  .social {
+    font-size: 1rem;
+  }
+  .skill {
+    font-size: 1rem;
+  }
+  .greeting {
+    font-size: 1rem;
+  }
+  .tech-content li {
+    width: 90%;
+  }
+}
+@media (max-width: 380px) {
+  .username {
+    font-size: 2rem;
+  }
+  .info {
+    font-size: 1rem;
+  }
+  .greeting,
+  .skill {
+    font-size: 1.2rem;
+  }
+  .a-imag{
+    height: 30%;
+  }
+}
+@media (max-width: 370px) {
+  .name,
+  .resume {
+    font-size: 1rem;
+  }
+  .username {
+    font-size: 2rem;
+  }
+  .a-content {
+    font-size: 1rem;
+  }
+  .a-imag{
+    height: 30%;
+  }
+}
+@media (max-width: 290) {
+  .username {
+    font-size: 0.4rem;
+  }
+}
